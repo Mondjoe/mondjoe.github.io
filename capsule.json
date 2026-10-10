@@ -1,48 +1,87 @@
 {
-  "capsule": "Charm Capsule",
-  "version": "1.0.0",
-  "owner": "Charm",
-  "sovereignty": {
-    "visibility": "visible",
-    "receivability": "receivable",
-    "authority": "sovereign",
-    "status": "immortalized"
+  "capsule": "Charm_Capsule",
+  "version": "2.0.0",
+  "owner": "Mondjoe",
+  "status": "production",
+  "updated": "2026-10-10T00:00:00Z",
+  "wallets": {
+    "ton": {
+      "primary": "UQCPDtyUU2dTRfCVwav9ZFBWBHlW20l1xSTf5wCrrgOF7IaP",
+      "versions": [
+        "w2r1",
+        "w2r2",
+        "w3r1",
+        "w3r2",
+        "w4r2",
+        "w5",
+        "v5r1"
+      ],
+      "secondary": "UQB0DYZ_eGKnunsHa0O4DDrwZ_Fn2Io1WfapGrsNG9Wksnyh"
+    },
+    "ethereum": {
+      "mainnet": "0x8dAc7abeB90807DC548d75d3F9dEC2f29E79B484"
+    },
+    "tron": {
+      "mainnet": [
+        "TQPnAZe5eys7NU65ve5ucFqUVTMDxjX1ec",
+        "TFfiXvQVS61fS4PxNhg3ofVvLs8J1RzkiN"
+      ]
+    },
+    "solana": {
+      "mainnet": "UQCPDtyUU2dTRfCVwav9ZFBWBHlW20l1xSTf5wCrrgOF7IaP"
+    }
   },
-  "chains": [
-    "base",
+  "protocols": [
+    {
+      "name": "Keeper DeFi",
+      "chain": "ton",
+      "type": "governance-defi",
+      "status": "live"
+    },
+    {
+      "name": "Getgems NFT Marketplace",
+      "chain": "ton",
+      "type": "nft-marketplace",
+      "status": "live",
+      "url": "https://getgems.io"
+    }
+  ],
+  "features": [
+    "multi-wallet-management",
+    "swap",
+    "staking",
+    "multisig",
+    "nft-collectibles",
+    "gas-management",
+    "governance",
+    "cross-chain"
+  ],
+  "tokens": [
+    "USDC",
+    "USDT",
+    "USDe",
+    "stUSDe",
+    "WETH",
+    "WBTC",
+    "SOL",
+    "TON"
+  ],
+  "chains_supported": [
     "ethereum",
-    "solana",
-    "tron",
     "ton",
-    "bitcoin"
+    "solana",
+    "tron"
   ],
-  "validators": [
-    "930187",
-    "603807"
-  ],
-  "snapshots": {
-    "registry": "metadata/snapshots/snapshot-list.json",
-    "path": "metadata/snapshots/"
+  "base_contract": {
+    "name": "TON Wallet Contract v5",
+    "repository": "ton-blockchain/wallet-contract-v5",
+    "url": "https://github.com/ton-blockchain/wallet-contract-v5"
   },
-  "governance": {
-    "manifest": "metadata/governance/capsule-manifest.json",
-    "proposals": "metadata/governance/proposals.json",
-    "templates": "metadata/governance/proposal-templates.json"
-  },
-  "validators_metadata": {
-    "index": "metadata/validators/index.json",
-    "path": "metadata/validators/"
-  },
-  "chains_metadata": {
-    "path": "metadata/chains/"
-  },
-  "assets": {
-    "og_image": "Assets/og-image.png",
-    "favicon": "favicon.ico"
-  },
-  "pwa": {
-    "manifest": "manifest.json",
-    "service_worker": "sw.js"
-  },
-  "updated": "2026-06-06T09:08:00Z"
+  "verification": {
+    "ethereum_explorer": "https://etherscan.io",
+    "ton_explorer": "https://tonscan.org",
+    "solana_explorer": "https://explorer.solana.com",
+    "tron_explorer": "https://tronscan.org",
+    "note": "This repository stores public wallet addresses and public contract references only. Private keys are never stored here."
+  }
 }

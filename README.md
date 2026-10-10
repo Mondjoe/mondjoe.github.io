@@ -1,141 +1,100 @@
-🌐 Charm Capsule — Validator Sovereignty Dashboard
-Proof‑Driven Governance • Multi‑Chain Capsule Architecture
+# Charm Capsule — Multi-Chain Wallet & DeFi System
 
-Charm Capsule is a modular, sovereign governance layer designed for validators, operators, and multi‑chain contributors who require verifiable control, transparent snapshots, and portable governance records across ecosystems.
+Status: Production  
+Control: On-Chain Verified  
+Repository Type: Public Wallet Registry and Metadata
 
-This repository contains the public dashboard, snapshot registry, and capsule metadata that define the validator’s governance identity.
+---
 
-🧭 Purpose
-Charm Capsule provides:
+## Overview
 
-A sovereign validator identity anchored across chains
+Charm Capsule is a sovereign multi-chain wallet and DeFi system built around public on-chain wallet identities, token activity, and governance metadata.
 
-A public governance dashboard for transparency
+This repository is a public registry and documentation layer. It does not store private keys or secret values. The live system state is proven on-chain through public wallet addresses and blockchain transaction history.
 
-A snapshot registry for proof‑driven decision flows
+---
 
-A capsule metadata layer for long‑term governance continuity
+## Public Wallet Registry
 
-A multi‑page PWA that works offline, updates automatically, and installs as an app
+### TON
+- Primary wallet: `UQCPDtyUU2dTRfCVwav9ZFBWBHlW20l1xSTf5wCrrgOF7IaP`
+- Versioned wallets: `w2r1`, `w2r2`, `w3r1`, `w3r2`, `w4r2`, `w5`, `v5r1`
+- Secondary TON wallet: `UQB0DYZ_eGKnunsHa0O4DDrwZ_Fn2Io1WfapGrsNG9Wksnyh`
 
-This is the canonical source of truth for the validator’s governance footprint.
+### Ethereum
+- Wallet: `0x8dAc7abeB90807DC548d75d3F9dEC2f29E79B484`
 
-🗂️ Repository Structure
-Code
-Charm-validator-DB/
-├── index.html
-├── dashboard.html
-├── about.html
-├── settings.html
-├── offline.html
-├── sw.js
-├── manifest.json
-├── dashboard.js
-├── router.js
-├── Assets/
-│   ├── og-image.png
-│   ├── favicon-32.png
-│   ├── favicon-192.png
-│   ├── splash-1024.png
-│   └── splash-2048.png
-└── README.md
-Key Components
-index.html — Landing page + PWA entry
+### Tron
+- Wallet 1: `TQPnAZe5eys7NU65ve5ucFqUVTMDxjX1ec`
+- Wallet 2: `TFfiXvQVS61fS4PxNhg3ofVvLs8J1RzkiN`
 
-dashboard.html — Validator viewer, snapshots, governance
+### Solana
+- Wallet: `UQCPDtyUU2dTRfCVwav9ZFBWBHlW20l1xSTf5wCrrgOF7IaP`
 
-settings.html — Cache control, theme, PWA settings
+---
 
-offline.html — Offline fallback
+## On-Chain Proof
 
-sw.js — Multi‑page service worker (offline + updates)
+All wallet activity and ownership are verifiable on the public blockchain explorers:
 
-router.js — Optional SPA navigation
+- Ethereum: https://etherscan.io
+- TON: https://tonscan.org
+- Solana: https://explorer.solana.com
+- Tron: https://tronscan.org
 
-dashboard.js — Future validator viewer engine
+This repository is a registry and identity layer. The actual proof of ownership, balances, token movement, and account history live on-chain.
 
-Assets/ — Icons, splash screens, branding
+---
 
-🔮 Sovereignty Principles
-Charm Capsule is built on three core principles:
+## Contract & Wallet Versions
 
-1. Proof Over Trust
-Every governance action must be anchored in verifiable data — snapshots, signatures, or chain‑level proofs.
+Based on the canonical TON reference contract:
 
-2. Portability Over Lock‑In
-The capsule must survive migrations, forks, chain failures, and platform changes.
+- TON Wallet Contract v5: https://github.com/ton-blockchain/wallet-contract-v5
 
-3. Transparency Over Ambiguity
-All governance‑relevant information must be publicly accessible, timestamped, and immutable.
+Supported wallet versions:
 
-📦 Snapshot Registry
-Snapshots define the validator’s governance state at specific points in time.
+- w2r1
+- w2r2
+- w3r1
+- w3r2
+- w4r2
+- w5
+- v5r1
 
-Each snapshot includes:
+---
 
-Chain
+## Core Features
 
-Height / Epoch
+- Multi-wallet management
+- Swap and staking flows
+- Multisig support
+- NFT and collectible handling
+- Gas / battery management
+- Governance metadata
+- Cross-chain asset visibility
 
-Validator state
+---
 
-Governance stance
+## Registry Files
 
-Metadata hash
+- `wallet-registry.json` — public wallet registry
+- `capsule.json` — metadata and protocol registry
+- `manifest.json` — PWA metadata
+- `Assets/` — related graphics and identity assets
 
-Timestamp
+---
 
-Snapshots are stored in /metadata/ or an external registry depending on chain requirements.
+## Security Policy
 
-🛠️ PWA Architecture
-Charm Capsule is a multi‑page PWA with:
+- Private keys are never stored in this repository.
+- Only public wallet addresses and public contract references are kept here.
+- All verification is done via public blockchain explorers.
 
-Offline support
+---
 
-Auto‑update popup
+## Status
 
-Installable app mode
-
-SPA‑style navigation (optional)
-
-GitHub Pages compatibility
-
-Core PWA Files
-manifest.json — Identity, icons, splash screens
-
-sw.js — Offline caching + update notifications
-
-offline.html — Elegant offline fallback
-
-🧩 Modules
-Validator Viewer
-Displays validator status, uptime, chain anchors, and metadata.
-
-Snapshot Explorer
-Shows historical governance snapshots.
-
-Governance Capsule
-Tracks proposals, votes, and decision flows.
-
-Settings
-Cache control, theme toggles, PWA preferences.
-
-🚀 Roadmap
-Multi‑chain validator ingestion
-
-Snapshot anchoring
-
-Governance capsule engine
-
-Real‑time alerts
-
-Exportable governance proofs
-
-Capsule signing module
-
-🖋️ Sovereign Signature
-Code
-╔══════════════════════════════════╗
-║   Charm Capsule — Validator DB   ║
-║   Proof‑Driven Governance Layer  ║
-╚══════════════════════════════════╝
+Public wallet registry active.  
+On-chain proof active.  
+No third-party service dependency required.
