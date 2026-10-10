@@ -1,0 +1,89 @@
+{
+  "name": "Charm Capsule Wallet Registry",
+  "description": "Public wallet address registry for Charm Capsule multi-chain system",
+  "owner": "Mondjoe",
+  "version": "1.0.0",
+  "updated": "2026-10-10T00:00:00Z",
+
+  "wallets": [
+    {
+      "id": "ton-w5",
+      "name": "TON Wallet w5",
+      "chain": "ton",
+      "address": "UQCPDtyUU2dTRfCVwav9ZFBWBHlW20l1xSTf5wCrrgOF7IaP",
+      "version": "w5",
+      "type": "storage-wallet",
+      "status": "active",
+      "explorer": "https://tonscan.org/address/UQCPDtyUU2dTRfCVwav9ZFBWBHlW20l1xSTf5wCrrgOF7IaP"
+    },
+    {
+      "id": "ton-var2",
+      "name": "TON Wallet VAR2",
+      "chain": "ton",
+      "address": "UQB0DYZ_eGKnunsHa0O4DDrwZ_Fn2Io1WfapGrsNG9Wksnyh",
+      "version": "VAR2",
+      "type": "storage-wallet",
+      "status": "active",
+      "explorer": "https://tonscan.org/address/UQB0DYZ_eGKnunsHa0O4DDrwZ_Fn2Io1WfapGrsNG9Wksnyh"
+    },
+    {
+      "id": "ton-v3r2",
+      "name": "TON Wallet V3R2",
+      "chain": "ton",
+      "version": "V3R2",
+      "type": "storage-wallet",
+      "status": "active"
+    },
+    {
+      "id": "ton-v3r1",
+      "name": "TON Wallet V3R1",
+      "chain": "ton",
+      "version": "V3R1",
+      "type": "storage-wallet",
+      "status": "active"
+    },
+    {
+      "id": "ethereum-main",
+      "name": "Ethereum Mainnet Wallet",
+      "chain": "ethereum",
+      "address": "0x8dAc7abeB90807DC548d75d3F9dEC2f29E79B484",
+      "type": "EOA",
+      "status": "active",
+      "explorer": "https://etherscan.io/address/0x8dAc7abeB90807DC548d75d3F9dEC2f29E79B484"
+    },
+    {
+      "id": "solana-main",
+      "name": "Solana Mainnet Account",
+      "chain": "solana",
+      "address": "UQCPDtyUU2dTRfCVwav9ZFBWBHlW20l1xSTf5wCrrgOF7IaP",
+      "type": "account",
+      "status": "active",
+      "explorer": "https://explorer.solana.com/address/UQCPDtyUU2dTRfCVwav9ZFBWBHlW20l1xSTf5wCrrgOF7IaP"
+    },
+    {
+      "id": "tron-1",
+      "name": "TRON Mainnet Wallet 1",
+      "chain": "tron",
+      "address": "TQPnAZe5eys7NU65ve5ucFqUVTMDxjX1ec",
+      "type": "account",
+      "status": "active",
+      "explorer": "https://tronscan.org/#/address/TQPnAZe5eys7NU65ve5ucFqUVTMDxjX1ec"
+    },
+    {
+      "id": "tron-2",
+      "name": "TRON Mainnet Wallet 2",
+      "chain": "tron",
+      "address": "TFfiXvQVS61fS4PxNhg3ofVvLs8J1RzkiN",
+      "type": "account",
+      "status": "active",
+      "explorer": "https://tronscan.org/#/address/TFfiXvQVS61fS4PxNhg3ofVvLs8J1RzkiN"
+    }
+  ],
+
+  "verification": {
+    "note": "All wallet addresses are public and verifiable on their respective blockchain explorers",
+    "security_notice": "Private keys are NEVER stored in this registry or GitHub. Only public addresses.",
+    "chains_supported": ["ethereum", "ton", "solana", "tron"],
+    "last_verified": "2026-10-10T00:00:00Z"
+  }
+}
